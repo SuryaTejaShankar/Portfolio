@@ -1,315 +1,44 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Surya Teja — MERN Stack Developer</title>
-    <meta name="description" content="Surya Teja — MERN Stack Developer | Portfolio" />
-    
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <style>
-        /* ======= Reset & base ======= */
-        :root{
-            --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#7c5cff; --glass: rgba(255,255,255,0.04);
-            --maxw:1100px;
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-        }
-        *{box-sizing:border-box}
-        html,body{height:100%;margin:0;background:linear-gradient(180deg,#071027 0%,#081226 60%);color:#e6eef8}
-        a{color:inherit;text-decoration:none}
-        img{max-width:100%;display:block}
-        .container{max-width:var(--maxw);margin:0 auto;padding:32px}
-
-        /* ======= Header / Nav ======= */
-        header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:60}
-        .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-        .brand{display:flex;gap:12px;align-items:center}
-        .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4bb6ff);display:flex;align-items:center;justify-content:center;font-weight:700}
-        nav{display:flex;gap:18px;align-items:center}
-        .navlink{padding:8px 12px;border-radius:8px;transition:all .18s}
-        .navlink:hover{background:var(--glass)}
-        .cta{padding:8px 14px;background:linear-gradient(90deg,var(--accent),#4bb6ff);color:#041225;border-radius:10px;font-weight:600;transition:all 0.3s ease;}
-        .cta:hover{transform: scale(1.05);}
-        .hamburger{display:none}
-
-        /* ======= Hero ======= */
-        .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:56px 0}
-        .hero-left h1{font-size:36px;margin:0 0 12px}
-        .headline{font-size:18px;color:var(--muted);line-height:1.6}
-        .actions{margin-top:22px;display:flex;gap:12px}
-        .btn{padding:10px 14px;border-radius:10px;border:none;cursor:pointer; transition: all 0.2s ease;}
-        .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06)}
-        .btn-outline:hover{background:var(--glass);}
-        .btn:active{transform: scale(0.98);}
-        .profile-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:14px;box-shadow:0 10px 30px rgba(2,6,23,.6)}
-        .profile-img{width:100%;height:320px;border-radius:10px;background:linear-gradient(180deg,#22314d,#0f1620);display:flex;align-items:center;justify-content:center;color:var(--muted)}
-
-        /* ======= About / Skills ======= */
-        section{padding:40px 0}
-        .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-        .card{background:var(--card);padding:20px;border-radius:12px; transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;}
-        .card:hover{transform: translateY(-5px); box-shadow: 0 15px 40px rgba(2, 6, 23, .8);}
-        .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-        .badge{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:13px}
-
-        /* ======= Projects ======= */
-        .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-        .project{display:flex;gap:12px;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));align-items:center; transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;}
-        .project:hover{transform: translateY(-5px); box-shadow: 0 15px 40px rgba(2, 6, 23, .8);}
-        .proj-thumb{width:120px;height:80px;border-radius:8px;background:#081425;display:flex;align-items:center;justify-content:center;color:var(--muted)}
-        .proj-meta h4{margin:0 0 6px}
-        .proj-actions{margin-top:8px;display:flex;gap:8px}
-
-        /* ======= Contact ======= */
-        .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:22px}
-        form input,form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
-        form button{margin-top:8px}
-
-        /* ======= Footer ======= */
-        footer{padding:20px 0;color:var(--muted);text-align:center}
-
-        /* ======= Responsive ======= */
-        @media (max-width:980px){
-            .hero{grid-template-columns:1fr;}
-            .projects{grid-template-columns:1fr}
-            .grid-2{grid-template-columns:1fr}
-            nav{display:none}
-            .hamburger{display:block}
-        }
-    </style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10110f"><meta name="description" content="Surya Teja — Computer Science Engineering student building practical solutions across software, data, cloud and intelligent systems.">
+  <meta property="og:title" content="Surya Teja — Developer & Builder"><meta property="og:description" content="A portfolio of software, data and cloud projects.">
+  <title>Surya Teja — Developer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <header>
-        <div class="container topbar">
-            <div class="brand">
-                <div class="logo">ST</div>
-                <div>
-                    <div style="font-weight:700">Surya Teja</div>
-                    <div style="font-size:12px;color:var(--muted)">MERN Stack Developer</div>
-                </div>
-            </div>
-
-            <nav id="nav">
-                <a class="navlink" href="#about">About</a>
-                <a class="navlink" href="#projects">Projects</a>
-                <a class="navlink" href="#contact">Contact</a>
-                <a class="navlink cta" id="resumeBtn" href="Surya_Teja_Resume.pdf" download>Download Resume</a>
-            </nav>
-
-            <button class="hamburger navlink" id="navToggle">☰</button>
-        </div>
-    </header>
-
-    <main class="container">
-        <section class="hero" id="home">
-            <div class="hero-left" data-aos="fade-right">
-                <h1>Hi, I’m Surya Teja — MERN Stack Developer</h1>
-                <p class="headline">I build responsive, user-friendly web applications and APIs. I specialize in React, Node.js, Express, and MongoDB. I design clean UI and implement robust backend systems.</p>
-                <div class="actions">
-                    <button class="btn cta" id="hireBtn">Hire Me</button>
-                    <button class="btn btn-outline" id="projectsBtn">See Projects</button>
-                </div>
-
-                <div style="margin-top:28px;display:flex;gap:16px;align-items:center">
-                    <div style="min-width:110px">
-                        <div style="font-size:12px;color:var(--muted)">Location</div>
-                        <div>India</div>
-                    </div>
-                    <div style="min-width:110px">
-                        <div style="font-size:12px;color:var(--muted)">Email</div>
-                        <div><a href="mailto:ssurya.suraj04@gmail.com">ssurya.suraj04@gmail.com</a></div>
-                    </div>
-                </div>
-            </div>
-
-            <aside class="profile-card" data-aos="fade-left">
-                <div class="profile-img"><img src="my_profile_pic.jpg" alt="Surya Teja Profile Picture"></div>
-                <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
-                    <div>
-                        <div style="font-weight:700">Surya Teja</div>
-                        <div style="font-size:13px;color:var(--muted)">Full-stack developer — React & Node</div>
-                    </div>
-                    <div style="text-align:right">
-                        <div style="font-size:12px;color:var(--muted)">Resume</div>
-                        <div style="font-weight:700">Available</div>
-                    </div>
-                </div>
-            </aside>
-        </section>
-
-        <section id="about">
-            <div class="grid-2">
-                <div class="card" data-aos="fade-up">
-                    <h3>About Me</h3>
-                    <p style="color:var(--muted)">I’m Surya — a MERN Stack developer with a passion for building production-ready web applications. I build clean UI, responsive designs, and scalable backends. I enjoy learning new technologies and collaborating on impactful projects.</p>
-                    <div style="margin-top:12px">
-                        <strong>Tech stack</strong>
-                        <div class="skills">
-                            <div class="badge">React</div>
-                            <div class="badge">Node.js</div>
-                            <div class="badge">Express</div>
-                            <div class="badge">MongoDB</div>
-                            <div class="badge">JavaScript</div>
-                            <div class="badge">HTML & CSS</div>
-                            <div class="badge">Git</div>
-                            <div class="badge">REST APIs</div>
-                            <div class="badge">Deployment</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card" data-aos="fade-up" data-aos-delay="200">
-                    <h3>Experience</h3>
-                    <p style="color:var(--muted)">Worked on note-taking applications, hospital management systems, and several full-stack projects. Comfortable with Git, REST APIs, and deployment.</p>
-                    <h4 style="margin-top:12px">Education</h4>
-                    <p style="color:var(--muted);margin:0">B.Tech — In Progress</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h3>Selected Projects</h3>
-            <div class="projects">
-                <div class="project" data-aos="fade-up">
-                    <div class="proj-thumb">Budget App</div>
-                    <div class="proj-meta">
-                        <h4>Budget Application (React)</h4>
-                        <div style="color:var(--muted);font-size:13px">A full CRUD budget app with authentication and graph support.</div>
-                        <div class="proj-actions">
-                            <a class="btn" href="https://github.com/SuryaTejaShankar/family-budget-application" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            <a class="btn btn-outline" href="https://family-budget-application.vercel.app/login" target="_blank" rel="noopener noreferrer">Live</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project" data-aos="fade-up" data-aos-delay="200">
-                    <div class="proj-thumb">Hospital</div>
-                    <div class="proj-meta">
-                        <h4>Hospital Management</h4>
-                        <div style="color:var(--muted);font-size:13px">Doctor dashboard, appointments, user authentication, and admin panel.</div>
-                        <div class="proj-actions">
-                            <a class="btn" href="https://github.com/SuryaTejaShankar/hospitalManagement" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                    </div>
-                </div>
-
-                <div class="project" data-aos="fade-up">
-                    <div class="proj-thumb">Other</div>
-                    <div class="proj-meta">
-                        <h4>Other Projects</h4>
-                        <div style="color:var(--muted);font-size:13px">Small utilities, scripts, and demos used for interviews and training.</div>
-                        <div class="proj-actions">
-                            <a class="btn" href="https://github.com/SuryaTejaShankar" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact">
-            <h3>Contact</h3>
-            <div class="contact-grid">
-                <div class="card" data-aos="fade-right">
-                    <p style="color:var(--muted)">Want to work together or hire me for a role? Send a message — I usually reply within a day.</p>
-                    <div style="margin-top:12px">
-                        <strong>Email</strong>
-                        <div style="color:var(--muted)"><a href="mailto:ssurya.suraj04@gmail.com">ssurya.suraj04@gmail.com</a></div>
-                    </div>
-                    <div style="margin-top:12px">
-                        <strong>Socials</strong>
-                        <div style="color:var(--muted)">GitHub: <a href="https://github.com/SuryaTejaShankar">SuryaTejaShankar</a></div>
-                    </div>
-                </div>
-
-                <form class="card" id="contactForm" data-aos="fade-left">
-                    <label for="name">Name</label>
-                    <input id="name" required placeholder="Your name" />
-                    <label for="email">Email</label>
-                    <input id="email" type="email" required placeholder="you@domain.com" />
-                    <label for="message">Message</label>
-                    <textarea id="message" rows="5" placeholder="Tell me about the project"></textarea>
-                    <button type="submit" class="btn cta">Send Message</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">© <span id="year"></span> Surya Teja</div>
-    </footer>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script>
-        // Initialize AOS
-        AOS.init({
-            duration: 800,
-            once: false // Animations will repeat every time on scroll
-        });
-
-        document.getElementById('year').textContent = new Date().getFullYear();
-
-        function openProject(url){
-            if(!url || url === '#'){
-                alert('Live/demo not available. Replace link with your project URL.');
-                return;
-            }
-            window.open(url, '_blank');
-        }
-
-        // Nav toggle for small screens
-        const navToggle = document.getElementById('navToggle');
-        navToggle.addEventListener('click', ()=>{
-            const nav = document.getElementById('nav');
-            const isVisible = nav.style.display === 'flex';
-            nav.style.display = isVisible ? 'none' : 'flex';
-            if (!isVisible) {
-                nav.style.flexDirection = 'column';
-                nav.style.gap = '12px';
-                nav.style.position = 'absolute';
-                nav.style.right = '24px';
-                nav.style.top = '64px';
-                nav.style.background = 'rgba(4,8,18,0.6)';
-                nav.style.padding = '12px';
-                nav.style.borderRadius = '10px';
-                nav.style.boxShadow = '0 5px 15px rgba(0,0,0,0.3)';
-            }
-        });
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(a=>{
-            a.addEventListener('click', function(e){
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
-            });
-        });
-
-        // Hire button & projects button
-        document.getElementById('hireBtn').addEventListener('click', ()=>{
-            window.location.href = 'mailto:ssurya.suraj04@gmail.com?subject=Hiring%20Enquiry&body=Hi%20Surya,';
-        });
-        document.getElementById('projectsBtn').addEventListener('click', ()=>{
-            document.getElementById('projects').scrollIntoView({behavior:'smooth'});
-        });
-
-        // Contact form submission (works without a backend by opening mail client)
-        document.getElementById('contactForm').addEventListener('submit', function(e){
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
-    
-    if (name && email && message) {
-        const subject = encodeURIComponent(`Message from your portfolio by ${name}`);
-        const body = encodeURIComponent(`Name: ${name}\r\nEmail: ${email}\r\n\r\nMessage:\r\n${message}`);
-        
-        window.location.href = `mailto:ssurya.suraj04@gmail.com?subject=${subject}&body=${body}`;
-    } else {
-        alert('Please fill out all fields.');
-    }
-});
-    </script>
-</body>
-</html>
+  <div class="noise" aria-hidden="true"></div><div class="cursor-object" aria-hidden="true"><span class="cursor-orbit"></span><svg viewBox="0 0 48 48" role="presentation"><path d="M24 2.5 29.2 18.8 45.5 24 29.2 29.2 24 45.5 18.8 29.2 2.5 24 18.8 18.8Z"/><circle cx="24" cy="24" r="3.2"/></svg><span class="cursor-core"></span></div>
+  <div class="loader" aria-hidden="true"><div class="loader-mark">ST<span>®</span></div><div class="loader-bottom"><span>INDEPENDENT THINKING. PRACTICAL BUILDING.</span><span class="loader-count">00</span></div><div class="loader-line"><i></i></div></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <header class="nav-wrap"><a class="brand" href="#top" aria-label="Surya Teja home">ST<span>®</span></a><nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected work</a><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a></nav><a class="nav-cta magnetic" href="assets/Surya_Teja_Resume.pdf" download>Resume <i data-lucide="arrow-up-right"></i></a><button class="menu-toggle" aria-label="Open menu"><span></span><span></span></button></header>
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-meta mono"><span><i class="live-dot"></i> AVAILABLE FOR OPPORTUNITIES</span><span>HYDERABAD, INDIA · 17°23′N</span></div>
+      <div class="hero-title-wrap"><p class="eyebrow reveal">COMPUTER SCIENCE · SOFTWARE · CLOUD</p><h1 class="hero-title"><span class="line-mask"><span>Curious by</span></span><span class="line-mask second"><span>nature<span class="lime">.</span></span></span></h1></div>
+      <div class="hero-bottom"><div class="hero-intro reveal"><span class="eyebrow">HELLO, I'M SURYA TEJA</span><p>I build thoughtful digital solutions at the intersection of <b>software, data and infrastructure.</b> From a line of code to a system that works in the real world — I enjoy making ideas useful.</p><a href="#work" class="text-link">EXPLORE MY WORK <i data-lucide="arrow-down-right"></i></a></div>
+        <div class="portrait-wrap reveal"><div class="portrait-frame"><img src="assets/profile.png" alt="Surya Teja wearing a navy suit"/><div class="portrait-index mono">FIG. 01 / THE BUILDER</div></div><div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div><span class="portrait-star">✳</span></div>
+        <div class="hero-side mono"><span>SCROLL TO<br>EXPLORE</span><span class="side-line"></span><span>01 — 05</span></div>
+      </div>
+      <div class="hero-foot mono"><span>BUILDING WITH INTENT, LEARNING IN PUBLIC.</span><span>SCROLL <i data-lucide="arrow-down"></i></span></div>
+    </section>
+    <section class="manifesto section-pad" id="about"><div class="section-kicker mono"><span>01 / THE APPROACH</span><span>ABOUT ME</span></div><div class="manifesto-grid"><h2 class="display reveal">Good work starts<br>with <em>good questions.</em></h2><div class="manifesto-copy reveal"><p class="large-copy">I’m a Computer Science student at CMR Institute of Technology, interested in how software, data and cloud systems come together to solve practical problems.</p><p>My experience comes from building academic and personal projects — monitoring system health, exploring image integrity, and developing database-driven applications. I value clear thinking, careful execution and continuous learning.</p><div class="fact-row"><div><strong>8.52</strong><span>CGPA</span></div><div><strong>2027</strong><span>GRADUATING</span></div><div><strong>03</strong><span>FEATURED BUILDS</span></div></div></div></div></section>
+    <section class="work section-pad" id="work"><div class="section-kicker mono"><span>02 / SELECTED WORK</span><span>THINGS I'VE BUILT ↘</span></div><div class="work-heading"><h2 class="display reveal">Proof of<br><em>curiosity.</em></h2><p class="work-note mono">A FEW PROJECTS THAT TURNED<br>QUESTIONS INTO WORKING SYSTEMS.</p></div>
+      <article class="project project-feature reveal"><div class="project-visual monitor-visual"><div class="visual-top mono"><span>SYS.MONITOR / 001</span><span>LIVE SYSTEM OVERVIEW</span></div><div class="monitor-ui"><div class="monitor-sidebar"><b>◈</b><span>OVERVIEW</span><span>PROCESSES</span><span>NETWORK</span><span>HISTORY</span></div><div class="monitor-main"><div class="monitor-heading"><span>System health</span><small>LOCAL MACHINE · STATUS NORMAL</small></div><div class="metric-grid"><div class="metric"><small>CPU USAGE</small><b>34<span>%</span></b><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="metric"><small>MEMORY</small><b>62<span>%</span></b><div class="bars bars-two"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="metric wide"><small>PERFORMANCE HISTORY</small><div class="chart"><svg viewBox="0 0 420 90" preserveAspectRatio="none"><path d="M0 70 C35 65 35 25 75 40 S120 75 155 45 S200 55 230 25 S280 55 315 34 S365 50 420 10"/><path class="chart-fill" d="M0 70 C35 65 35 25 75 40 S120 75 155 45 S200 55 230 25 S280 55 315 34 S365 50 420 10 L420 90 L0 90Z"/></svg></div></div></div></div></div><div class="project-info"><div class="project-number mono">01 / MONITORING & AI</div><div><h3>AI System<br>Health Monitor<span class="lime">.</span></h3><p>A system observability dashboard tracking CPU, memory, disk, network and running processes — with resource alerts, historical data and Llama 3.2-generated performance suggestions.</p><div class="tags"><span>PYTHON</span><span>STREAMLIT</span><span>PSUTIL</span><span>OLLAMA</span><span>PROMETHEUS / GRAFANA</span></div></div><span class="project-type mono">SYSTEMS / 2025–26</span></div></article>
+      <article class="project project-row reveal"><div class="project-visual forge-visual"><div class="forge-label mono">IMAGE ANALYSIS / 002</div><div class="forge-image"><div class="face-shape"><div class="face-eye left"></div><div class="face-eye right"></div><div class="face-nose"></div><div class="face-mouth"></div></div><div class="scan-line"></div><div class="scan-box"></div><span class="scan-tag mono">REGION OF INTEREST</span></div><div class="forge-bottom mono"><span>INPUT IMAGE</span><span>MSE / MS-SSIM</span><span>ANALYSIS VIEW</span></div></div><div class="project-info"><div class="project-number mono">02 / COMPUTER VISION</div><div><h3>Image Forgery<br>Detection System<span class="lime">.</span></h3><p>Explores image integrity by comparing visual data, measuring differences with MSE and MS-SSIM, and highlighting suspicious regions for closer inspection.</p><div class="tags"><span>PYTHON</span><span>OPENCV</span><span>MATPLOTLIB</span><span>MSE</span><span>MS-SSIM</span></div></div><span class="project-type mono">COMPUTER VISION</span></div></article>
+      <article class="project project-row reverse reveal"><div class="project-visual travel-visual"><div class="travel-top mono"><span>GOUDS / TRAVELS</span><span>CAR RENTAL PLATFORM</span></div><div class="car-scene"><div class="road"></div><div class="car"><div class="car-window"></div><div class="wheel wheel-a"></div><div class="wheel wheel-b"></div></div><div class="location-pin"><i data-lucide="map-pin"></i></div></div><div class="travel-bottom mono"><span>SEARCH · BOOK · DRIVE</span><span>HYDERABAD, IN</span></div></div><div class="project-info"><div class="project-number mono">03 / DATABASE APPLICATION</div><div><h3>gouds-travels<span class="lime">.</span></h3><p>A car-rental platform supporting customer, owner and administrator workflows — including authentication, car listings, date-based availability, bookings and owner-application approvals.</p><div class="tags"><span>POSTGRESQL</span><span>SUPABASE</span><span>WEB APP</span></div></div><span class="project-type mono">PRODUCT / WEB</span></div></article>
+    </section>
+    <section class="capabilities section-pad" id="capabilities"><div class="section-kicker mono"><span>03 / TOOLKIT</span><span>CAPABILITIES</span></div><div class="cap-head"><h2 class="display reveal">Tools are<br>just the <em>start.</em></h2><p class="reveal">A practical toolkit built through coursework, experimentation and project work. Always learning, always refining.</p></div><div class="skill-list"><div class="skill-row reveal"><span class="skill-index mono">01</span><h3>Programming</h3><div class="skill-items"><span>Python</span><span>C</span><span>C++</span><span>Java</span></div><i data-lucide="code-2"></i></div><div class="skill-row reveal"><span class="skill-index mono">02</span><h3>Data & databases</h3><div class="skill-items"><span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>JSON</span><span>Pandas</span><span>Matplotlib</span></div><i data-lucide="database"></i></div><div class="skill-row reveal"><span class="skill-index mono">03</span><h3>Cloud & monitoring</h3><div class="skill-items"><span>AWS EC2</span><span>Docker</span><span>Prometheus</span><span>Grafana</span></div><i data-lucide="cloud"></i></div><div class="skill-row reveal"><span class="skill-index mono">04</span><h3>Vision & tools</h3><div class="skill-items"><span>OpenCV</span><span>Git</span><span>GitHub</span><span>Supabase</span><span>Ollama</span><span>Streamlit</span><span>Psutil</span></div><i data-lucide="scan-eye"></i></div><div class="skill-row reveal"><span class="skill-index mono">05</span><h3>CS foundations</h3><div class="skill-items"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span></div><i data-lucide="brain-circuit"></i></div></div></section>
+    <section class="journey section-pad"><div class="section-kicker mono"><span>04 / THE FOUNDATION</span><span>EDUCATION & RECOGNITION</span></div><div class="journey-grid"><div><h2 class="display reveal">Built on<br><em>learning.</em></h2><div class="education-list"><div class="edu-item reveal"><span class="mono">2023 — 2027</span><h3>CMR Institute of Technology</h3><p>B.Tech, Computer Science & Engineering</p><b>CGPA 8.52</b></div><div class="edu-item reveal"><span class="mono">2021 — 2023</span><h3>Prathibha Junior College</h3><p>MPC</p><b>91.1%</b></div></div></div><div class="cert-card reveal"><span class="mono">CERTIFICATION / 001</span><div class="cert-seal">D<span>✳</span></div><h3>Deloitte Data Analytics<br>Job Simulation</h3><p>Forage · Certificate of Completion</p><span class="mono cert-date">SEPTEMBER 2025</span><div class="cert-line"></div></div></div></section>
+    <section class="contact section-pad" id="contact"><div class="section-kicker mono"><span>05 / YOUR TURN</span><span>LET'S CONNECT</span></div><div class="contact-main"><p class="eyebrow reveal">HAVE A QUESTION, IDEA OR OPPORTUNITY?</p><h2 class="contact-title reveal">Let's make<br><em>something</em><br>matter<span class="lime">.</span></h2><a class="contact-circle magnetic" href="mailto:ssurya.suraj04@gmail.com" aria-label="Email Surya Teja"><i data-lucide="arrow-up-right"></i></a></div><div class="contact-bottom"><div><span class="mono">EMAIL</span><a href="mailto:ssurya.suraj04@gmail.com">ssurya.suraj04@gmail.com</a></div><div><span class="mono">PHONE</span><a href="tel:+918688291748">+91 86882 91748</a></div><div><span class="mono">LOCATION</span><p>Hyderabad, India</p></div></div></section>
+  </main>
+  <footer class="footer section-pad"><a class="brand" href="#top">ST<span>®</span></a><span class="mono">DESIGNED & BUILT WITH INTENT.</span><a class="back-top mono" href="#top">BACK TO TOP ↑</a><span class="mono">© <span id="year"></span> SURYA TEJA</span></footer>
+  <div class="mobile-menu"><a href="#about">About ↗</a><a href="#work">Selected work ↗</a><a href="#capabilities">Capabilities ↗</a><a href="#contact">Contact ↗</a></div>
+</body></html>
